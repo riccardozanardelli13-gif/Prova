@@ -1426,7 +1426,28 @@ td.bt{border-right:2px solid rgba(15,23,42,.38)}
   <button id="m-t" class="mi" onclick="setMode('torneo')"><span class="ic">🥇</span><span class="tx"><strong>Torneo</strong><small>Tabellino da 15 giocatori</small></span><b>15</b></button>
   <div id="m-st" class="mst"><span>📋 Righe del tabellino</span><div class="stp"><button onclick="chRows(-1)" aria-label="Meno righe">−</button><span id="m-n">12</span><button onclick="chRows(1)" aria-label="Più righe">+</button></div></div>
   <div class="msp"></div>
-  <div class="mh">📊 Partita</div>
+  <div class="mh">📊 Partita <div class="msp"></div>
+<div class="mh">📤 Esportazioni</div>
+<button type="button" class="mi" onclick="closeMenu();exportPDF()">
+  <span class="ic">📄</span>
+  <span class="tx"><strong>Esporta PDF</strong><small>Esporta tutta la partita in PDF</small></span>
+</button>
+<button type="button" class="mi" onclick="closeMenu();exportLog()">
+  <span class="ic">📜</span>
+  <span class="tx"><strong>Esporta lista log</strong><small>Esporta la lista log come dalla schermata Log</small></span>
+</button>
+<button type="button" class="mi" onclick="closeMenu();exportJSON()">
+  <span class="ic">💾</span>
+  <span class="tx"><strong>Salva backup</strong><small>Salva il backup in formato JSON</small></span>
+</button>
+<button type="button" class="mi" onclick="closeMenu();exportTabellinoTxt()">
+  <span class="ic">📝</span>
+  <span class="tx"><strong>Esporta tabellino scritto</strong><small>Esporta il tabellino scritto in TXT</small></span>
+</button>
+<button type="button" class="mi" onclick="closeMenu();exportPlayerData()">
+  <span class="ic">🏀</span>
+  <span class="tx"><strong>Esporta dati giocatori</strong><small>Esporta i dati giocatori come da Statistiche</small></span>
+</button> </div>
   <button class="mi" onclick="exportPDF()"><span class="ic">📄</span><span class="tx"><strong id="m-pdf">Esporta PDF</strong><small>Scarica il referto della partita</small></span></button>
   <button class="mi" onclick="openLog()"><span class="ic">📜</span><span class="tx"><strong>Log azioni</strong><small>Elenco di tutto quello che hai registrato</small></span></button>
   <button class="mi" onclick="togSub('m-imp')"><span class="ic">👥</span><span class="tx"><strong>Importa roster</strong><small>Carica i giocatori di una squadra</small></span><span class="chev">›</span></button>
